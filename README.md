@@ -1,6 +1,6 @@
 ### Hi, I'm Nicola Tommasi 👋
 
-Software Engineer on **Chrome** at **Google** in Munich—contributing to **Chromium** across browser privacy & security, Settings/WebUI, and Chrome for Android ([view my Chromium CLs](https://chromium-review.googlesource.com/q/owner:tommasin@chromium.org)).
+Software Engineer on **Chrome** at **Google** in Munich - contributing to **Chromium** across browser privacy & security, Settings/WebUI, and Chrome for Android ([view my Chromium CLs](https://chromium-review.googlesource.com/q/owner:tommasin@chromium.org)).
 
 I care deeply about the web platform, frontend architecture, and building practical developer & testing tools that make engineering teams faster. Outside of work, my open-source libraries are downloaded **~1M times a month** on npm.
 
